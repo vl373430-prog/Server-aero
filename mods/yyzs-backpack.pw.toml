@@ -1,0 +1,13 @@
+name = "yyz's backpack"
+filename = "yyzsbackpack-0.0.12-reborn+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zO7tsTJN/versions/81DsuvDR/yyzsbackpack-0.0.12-reborn%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "e29cb28028da0bba7a4412dc3130d8056922b03cce4387247d2cba12938a72cc648d4c1f931fca5f995e31bfb683d0030f2fefc9f4ffcd33ea6ff25de3804fe3"
+
+[update]
+[update.modrinth]
+mod-id = "zO7tsTJN"
+version = "81DsuvDR"

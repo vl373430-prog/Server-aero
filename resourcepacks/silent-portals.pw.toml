@@ -1,0 +1,13 @@
+name = "Silent Portals"
+filename = "Silent Portals v1.1.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DfFblSfP/versions/iJhW5kLI/Silent%20Portals%20v1.1.zip"
+hash-format = "sha512"
+hash = "bd1d6f947d4984573fda0755b2d7baec2c3b33d007576f2843141db5ff244599933bd016405683560688a8f60e5b04b20926d702b490b5bd150cec8893cb1673"
+
+[update]
+[update.modrinth]
+mod-id = "DfFblSfP"
+version = "iJhW5kLI"

@@ -1,0 +1,7 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"petrochem:tin_nugget"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:crushed_raw_tin"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"createmetallurgy:molten_tin"},"type":"fluid_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"petrochem:bronze_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

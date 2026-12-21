@@ -1,0 +1,13 @@
+name = "BetterNether: New Dawn"
+filename = "BetterNether-21.0.29.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fxX3RlL5/versions/V7Lte5gF/BetterNether-21.0.29.jar"
+hash-format = "sha512"
+hash = "35c95deafeb124c7fff554355375f1ac0b2a620c91bd4c33ccec10614ec9944bf73ad6ac18122094be9d80e48925007adbe17f4b1620f0a659d3cc9a9b22a41c"
+
+[update]
+[update.modrinth]
+mod-id = "fxX3RlL5"
+version = "V7Lte5gF"

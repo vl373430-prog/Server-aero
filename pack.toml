@@ -1,0 +1,13 @@
+name = "Forgeulously Optimized Sborochka"
+author = "Ogent_Vl10"
+version = "1.4.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "a1c0d83ac805a13a999052b516fbd862f5e91ca4e6b2f5fef19567356c4b6976"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.264"
