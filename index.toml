@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/.puzzle_cache/mojangstudios.png"
-hash = "27d2a588a33e94aff8cea4ea6090509ab3e10640f980e63dfd317c6b0dcd30df"
-
-[[files]]
 file = "config/DistantHorizons.toml"
 hash = "e043016e4e693c62cebd11be5d3daef0e0275c51f7a5dc40b6951d212d934175"
 
@@ -1745,14 +1741,6 @@ file = "config/streamsreflowing.properties"
 hash = "a0bcd923c021c8457e848636a797a98976a4615c81592eda0f89ab13bf1e685e"
 
 [[files]]
-file = "config/streamsreflowing/bank_features/.guide_version"
-hash = "915ae4e245a8938291ef90f1ed56a67e181036d0b3bde7bdad9db5f599e77449"
-
-[[files]]
-file = "config/streamsreflowing/bank_features/.withdrew_2_13_2"
-hash = "47b8a74a89873686ce4c3400289a2fe8cfc7ff7f1f7f25ef4fb781f101aaf9a2"
-
-[[files]]
 file = "config/streamsreflowing/bank_features/GUIDE.md"
 hash = "b0adf8e51e1c214172a26f7945fc65a0fc63ec49cf10af2f28fd44776244391c"
 
@@ -1783,10 +1771,6 @@ hash = "bc4f2c2e2894ea2b38d5a3abbf6664a07d87a318adebbc59ddbe6d6e53d3fe38"
 [[files]]
 file = "config/streamsreflowing/bank_features/examples/riverside_stumps.json"
 hash = "3fefd4ede5d87fe46e74c19e642fb8ffc90dffee1b8ee255f1ae823a6bcb7178"
-
-[[files]]
-file = "config/streamsreflowing/bank_styles/.guide_version"
-hash = "915ae4e245a8938291ef90f1ed56a67e181036d0b3bde7bdad9db5f599e77449"
 
 [[files]]
 file = "config/streamsreflowing/bank_styles/GUIDE.md"
@@ -2600,6 +2584,7 @@ metafile = true
 [[files]]
 file = "mods/luxium-neoforge-2.8.6-pre-alpha-1.21.1-fixfixfixfix.jar"
 hash = "e21ac1d24116c802ef232ed42ef3ffe679060211fc57d18620181a60481a257c"
+side = "client"
 
 [[files]]
 file = "mods/make-it-compatible-sable-1.0.0.jar"
@@ -2764,6 +2749,7 @@ metafile = true
 file = "mods/roxy.pw.toml"
 hash = "80b7a22b088aa75720dcd25ce6f71400c4605bd9e63aed1bc6eaceaef73e5cc1"
 metafile = true
+side = "client"
 
 [[files]]
 file = "mods/rpl.pw.toml"
@@ -2909,6 +2895,7 @@ metafile = true
 file = "mods/voxy.pw.toml"
 hash = "1b15aa249e728fe7af88899bfa08ca4a7a629b0f440750138f74a9b36c607292"
 metafile = true
+side = "client"
 
 [[files]]
 file = "mods/wakes-reforged.pw.toml"
