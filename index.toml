@@ -2584,7 +2584,6 @@ metafile = true
 [[files]]
 file = "mods/luxium-neoforge-2.8.6-pre-alpha-1.21.1-fixfixfixfix.jar"
 hash = "e21ac1d24116c802ef232ed42ef3ffe679060211fc57d18620181a60481a257c"
-side = "client"
 
 [[files]]
 file = "mods/make-it-compatible-sable-1.0.0.jar"
@@ -2749,7 +2748,6 @@ metafile = true
 file = "mods/roxy.pw.toml"
 hash = "80b7a22b088aa75720dcd25ce6f71400c4605bd9e63aed1bc6eaceaef73e5cc1"
 metafile = true
-side = "client"
 
 [[files]]
 file = "mods/rpl.pw.toml"
@@ -2895,7 +2893,6 @@ metafile = true
 file = "mods/voxy.pw.toml"
 hash = "1b15aa249e728fe7af88899bfa08ca4a7a629b0f440750138f74a9b36c607292"
 metafile = true
-side = "client"
 
 [[files]]
 file = "mods/wakes-reforged.pw.toml"
