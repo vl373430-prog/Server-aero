@@ -1,6 +1,0 @@
-[
-  {"version":2},
-  {"recipe":"sliceanddice:cooking/farmersdelight/cooking/apple_cider_0","recipeType":"create:mixing","bookmarkType":"RECIPE"},
-  {"ingredient":{"id":"minecraft:diamond_pickaxe","components":{"minecraft:damage":161}},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"recipe":"create:crafting/kinetics/chain_conveyor","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"}
-]
