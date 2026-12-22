@@ -2893,6 +2893,7 @@ metafile = true
 file = "mods/voxy-seedgen.pw.toml"
 hash = "d9530c9fca47cd383d066a1fae06f56524b4311225d48d5b1eac7a9f6526aa89"
 metafile = true
+side = "client"
 
 [[files]]
 file = "mods/voxy.pw.toml"
