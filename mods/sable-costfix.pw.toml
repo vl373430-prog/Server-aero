@@ -1,0 +1,13 @@
+name = "sable costfix"
+filename = "sablecostfix-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "84c7a5f1502841a5053b9c0669afca14f43b3829"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9699229
+project-id = 1816507

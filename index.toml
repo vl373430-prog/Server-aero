@@ -2755,6 +2755,11 @@ hash = "907a7f3584909169937bdb0891304108f6a5291ae1fdce211b62e2e8c3e14e68"
 metafile = true
 
 [[files]]
+file = "mods/sable-costfix.pw.toml"
+hash = "21013387de4caa6eda25b5bf1f6132d6e6ef5b26aeabc5b011f74513e5f3e154"
+metafile = true
+
+[[files]]
 file = "mods/sable-ragdoll-corpse.pw.toml"
 hash = "e48a9f24f9c0e937b4aa46bcfec7e8ceaa40a4f29f4ea1c659c6d28575560320"
 metafile = true
