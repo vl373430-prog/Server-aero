@@ -1,0 +1,13 @@
+name = "Better Brewing"
+filename = "betterbrewing-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LJztcOfT/versions/o8Df6ZVU/betterbrewing-1.0.0.jar"
+hash-format = "sha512"
+hash = "bed237ea2ad3be9264b1ba3ac0dac7e59cb074c6d9d2102ca7ab4333c06b084ded8034bdeb5424cd236d7bbda58ff092196600b0fb2a1f25de29ecaad2e4bb33"
+
+[update]
+[update.modrinth]
+mod-id = "LJztcOfT"
+version = "o8Df6ZVU"

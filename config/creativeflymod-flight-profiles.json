@@ -1,0 +1,18 @@
+{
+  "selectedProfileIndex": 0,
+  "autoArmOnJoin": true,
+  "profiles": [
+    {
+      "name": "Profile 1",
+      "speed": 0.40921876
+    },
+    {
+      "name": "Fast",
+      "speed": 0.15
+    },
+    {
+      "name": "Super Fast",
+      "speed": 0.31982422
+    }
+  ]
+}

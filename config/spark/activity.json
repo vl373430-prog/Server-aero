@@ -1,0 +1,15 @@
+[
+  {
+    "user": {
+      "type": "player",
+      "name": "Ogent_Vl10",
+      "uniqueId": "079ad176-8700-4604-9901-7d2f7d33cee4"
+    },
+    "time": 1789297570491,
+    "type": "Profiler",
+    "data": {
+      "type": "file",
+      "value": "D:\\tut modrinth\\profiles\\Perfect Generation\\config\\spark\\profile-2026-09-13_14.06.10.sparkprofile"
+    }
+  }
+]

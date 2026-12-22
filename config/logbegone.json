@@ -1,0 +1,12 @@
+{
+  "logbegone": {
+    "phrases": ["GL_INVALID_OPERATION", "OpenGL debug message"]
+      "Disconnecting VANILLA connection attempt",
+      "Channels "
+    ],
+    "regex": [
+      "Disconnecting VANILLA connection attempt",
+      "Channels "
+    ]
+  }
+}
