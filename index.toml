@@ -1243,7 +1243,6 @@ hash = "f4ae91ed490d521e8680f65bcc21eb193bebbb6d3cebd95698ae7fa59f4e55d3"
 [[files]]
 file = "config/luxium-client.toml"
 hash = "13ab99a89c89e66baddf54552c96de7638a78d38fce62fbec0ca6701eb27d69e"
-side = "client"
 
 [[files]]
 file = "config/mezz_config/client/default/settings.ini"
@@ -1492,7 +1491,6 @@ hash = "ad67856bbc781758de6263a865ae40c3824bfaa0369a013f4f1c0e932b1f7b08"
 [[files]]
 file = "config/roxy-fog.json"
 hash = "ea28917faa59659fb1f2d43352ee41e95df7db6279dc04a0115d591f129d83fc"
-side = "client"
 
 [[files]]
 file = "config/rrls.toml"
@@ -2581,7 +2579,6 @@ metafile = true
 [[files]]
 file = "mods/luxium-neoforge-2.8.6-pre-alpha-1.21.1-fixfixfixfix.jar"
 hash = "e21ac1d24116c802ef232ed42ef3ffe679060211fc57d18620181a60481a257c"
-side = "client"
 
 [[files]]
 file = "mods/make-it-compatible-sable-1.0.0.jar"
@@ -2896,13 +2893,11 @@ metafile = true
 file = "mods/voxy-seedgen.pw.toml"
 hash = "d9530c9fca47cd383d066a1fae06f56524b4311225d48d5b1eac7a9f6526aa89"
 metafile = true
-side = "client"
 
 [[files]]
 file = "mods/voxy.pw.toml"
 hash = "1b15aa249e728fe7af88899bfa08ca4a7a629b0f440750138f74a9b36c607292"
 metafile = true
-side = "client"
 
 [[files]]
 file = "mods/wakes-reforged.pw.toml"
