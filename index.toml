@@ -2518,11 +2518,6 @@ hash = "b26d5949e773596d56bb310234f8682f8a9dafd377b2b5fb1bbdebb372e2a8fb"
 metafile = true
 
 [[files]]
-file = "mods/iris.pw.toml"
-hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
-metafile = true
-
-[[files]]
 file = "mods/it-takes-a-pillage-continuation.pw.toml"
 hash = "6ed3569361aa9242512f437d3ec7091add82bf6178762d2bca72549ac667ece4"
 metafile = true
