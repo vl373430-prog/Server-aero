@@ -1,2 +1,0 @@
-#If you encounter plants that you grow that are harvested completely instead of the default behavior as of Berry Bushes, set this to true and tell me about that plant. That way, I can add it to the block tag #c:berry_bushes to ignore them internally.
-disableOnSneaking = false
