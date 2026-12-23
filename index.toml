@@ -2688,7 +2688,7 @@ metafile = true
 
 [[files]]
 file = "mods/player-animation-library.pw.toml"
-hash = "9210cc54c6ca7d7a74d54b1996963547f8298eb38a96cccb5ec6755be1da7eaa"
+hash = "652ffdf99802d5de1dbf8a82c2d86dc95fe56cf8d6fd51642feb7a17d21e4e3a"
 metafile = true
 
 [[files]]
