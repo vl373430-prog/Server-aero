@@ -1,6 +1,7 @@
 name = "Hackers 'n Slashers"
 filename = "hackersandslashers-1.1.4-beta-6.1.jar"
 side = "both"
+pin = true
 
 [download]
 hash-format = "sha1"

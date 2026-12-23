@@ -415,7 +415,7 @@ metafile = true
 
 [[files]]
 file = "mods/hackers-n-slashers.pw.toml"
-hash = "b5f0c389aa4d037dd4139718eb8dc21a52691d3e0296965bc4eb7f7883e8b85f"
+hash = "ce76c996e459a59f4f89f32ee5d59973b154aa4ef80c783fcad7b19db333edde"
 metafile = true
 
 [[files]]
@@ -744,7 +744,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "2a001cdb3d5ac4970d422914083c27380eba8ebd40dfd435754fe6566ba78beb"
+hash = "fd7473a15dd771e7a7f53159840799afffc62dda2abc4ee95d7ee0cbeac569b2"
 metafile = true
 
 [[files]]
