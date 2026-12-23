@@ -2228,7 +2228,6 @@ metafile = true
 file = "mods/chunky.pw.toml"
 hash = "1d5cc2b6dcfd1fc3adba4566b1c29b57ff1175316678c1f22e63cbc3e28a5ba0"
 metafile = true
-side = "server"
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
